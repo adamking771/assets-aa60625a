@@ -1,1 +1,1 @@
-{"run":"48896860456","url":"","port":"","health":"","restarts":0,"up":19092,"ts":1797050271,"status":"running","err":"telegram.error.NetworkError: Bad Gateway"}
+{"run":"48896860456","url":"","port":"","health":"","restarts":0,"up":19394,"ts":1797050573,"status":"running","err":"2026-12-12 04:41:12,703 - root - ERROR - Error with model openai/gpt-oss-120b using client <openai.AsyncOpenAI object at 0x7a8e848d08a0>: Error code: 401 - Invalid API Key"}
